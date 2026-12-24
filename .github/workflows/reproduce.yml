@@ -1,0 +1,37 @@
+name: Reproduce analysis
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: "requirements*.txt"
+      - name: Install analysis and notebook dependencies
+        run: python -m pip install -r requirements-notebooks.txt
+      - name: Test published predictions before regenerating files
+        run: python -m unittest discover -s tests -v
+      - name: Rebuild tables and figures
+        run: |
+          python -m fairplay.pipeline
+          python -m fairplay.charts
+      - name: Validate and execute every notebook
+        run: |
+          mkdir -p /tmp/executed
+          python -m jupyter nbconvert --to notebook --execute --ExecutePreprocessor.timeout=180 --output-dir=/tmp/executed notebooks/*.ipynb
