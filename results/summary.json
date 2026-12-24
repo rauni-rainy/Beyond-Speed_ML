@@ -1,0 +1,157 @@
+{
+  "matiks": {
+    "pooled": {
+      "left": {
+        "zap": 163,
+        "rush": 93,
+        "pace": 144,
+        "crawl": 9,
+        "freeze": 3,
+        "score": 412,
+        "fast_share": 0.6213592233009708
+      },
+      "right": {
+        "zap": 39,
+        "rush": 52,
+        "pace": 87,
+        "crawl": 36,
+        "freeze": 7,
+        "score": 221,
+        "fast_share": 0.4117647058823529
+      }
+    },
+    "opponent_led": [
+      "D01",
+      "D08"
+    ],
+    "duels": 10,
+    "correct": 633
+  },
+  "checks": {
+    "n_adult_pairs": 1047,
+    "n_adults": 26,
+    "children": 130,
+    "post_error_checks": 1366,
+    "ms_change": 57.459807102958216,
+    "slower": 77,
+    "faster": 53,
+    "n_both": 122,
+    "opposite_signs": 58,
+    "within_1ms": {
+      "pairs": 6,
+      "people_at_least_twice": 0
+    },
+    "within_10ms": {
+      "pairs": 60,
+      "people_at_least_twice": 12
+    },
+    "within_50ms": {
+      "pairs": 235,
+      "people_at_least_twice": 26
+    },
+    "within_100ms": {
+      "pairs": 461,
+      "people_at_least_twice": 26
+    }
+  },
+  "ds001486": {
+    "n": 11665,
+    "people": 132,
+    "errors": 2277,
+    "models": {
+      "warmup": {
+        "mae_ms": 379.8863266180883,
+        "auroc": 0.712693429918009,
+        "brier": 0.14340998984663256,
+        "error_rate": 0.1951993141877411,
+        "mean_predicted_risk": 0.21619064568807392
+      },
+      "item": {
+        "mae_ms": 483.172255209576,
+        "auroc": 0.6482653876158072,
+        "brier": 0.1499236194765867,
+        "error_rate": 0.1951993141877411,
+        "mean_predicted_risk": 0.19521755178706324
+      },
+      "combined": {
+        "mae_ms": 371.7174441131612,
+        "auroc": 0.7705978057374846,
+        "brier": 0.13116496420006646,
+        "error_rate": 0.1951993141877411,
+        "mean_predicted_risk": 0.19502198738757623
+      },
+      "sequence": {
+        "mae_ms": 366.55167555352915,
+        "auroc": 0.7725374846630474,
+        "brier": 0.13091940560181553,
+        "error_rate": 0.1951993141877411,
+        "mean_predicted_risk": 0.1951062209729106
+      }
+    },
+    "warmup_minus_combined_mae_95": [
+      8.168882504927122,
+      4.385085638608426,
+      11.704038945361015
+    ],
+    "combined_minus_sequence_mae_95": [
+      5.165768559632038,
+      3.3544257212357733,
+      7.1809168405219275
+    ],
+    "warmup_minus_sequence_mae_95": [
+      13.334651064559159,
+      9.340869878371667,
+      17.149215604062064
+    ]
+  },
+  "ds003083": {
+    "n": 2423,
+    "people": 26,
+    "errors": 122,
+    "models": {
+      "warmup": {
+        "mae_ms": 187.84647131654972,
+        "auroc": 0.5876721453965132,
+        "brier": 0.049720304351313555,
+        "error_rate": 0.05035080478745357,
+        "mean_predicted_risk": 0.0758357408171688
+      },
+      "item": {
+        "mae_ms": 352.06109884495646,
+        "auroc": 0.7384601135643092,
+        "brier": 0.06849494776909498,
+        "error_rate": 0.05035080478745357,
+        "mean_predicted_risk": 0.19507079501620617
+      },
+      "combined": {
+        "mae_ms": 181.42834781477427,
+        "auroc": 0.7346930415143808,
+        "brier": 0.04653357444924749,
+        "error_rate": 0.05035080478745357,
+        "mean_predicted_risk": 0.08137460581979312
+      },
+      "sequence": {
+        "mae_ms": 178.7513371690709,
+        "auroc": 0.7456309088706977,
+        "brier": 0.0460784389951492,
+        "error_rate": 0.05035080478745357,
+        "mean_predicted_risk": 0.0804626738652698
+      }
+    },
+    "warmup_minus_combined_mae_95": [
+      6.418123501775461,
+      -3.4530664812296816,
+      15.777060152434165
+    ],
+    "combined_minus_sequence_mae_95": [
+      2.6770106457033793,
+      0.683692962677941,
+      4.961718217461898
+    ],
+    "warmup_minus_sequence_mae_95": [
+      9.09513414747884,
+      -0.6580814336934309,
+      18.291241031243928
+    ]
+  }
+}
